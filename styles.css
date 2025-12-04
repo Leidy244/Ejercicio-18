@@ -1,0 +1,182 @@
+/*
+ * Configuración general y reset básico
+ */
+body {
+    font-family: sans-serif; 
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal de la aplicación */
+.finder-container {
+    width: 380px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+/* * Estilos del Header (Solo logo y título)
+ */
+.finder-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px; 
+}
+
+.logo {
+    width: 20px;
+    height: 20px;
+    background-color: #000; 
+    border-radius: 50%;
+}
+
+.finder-header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* * Estilos del Dropdown (Selector de lenguaje)
+ */
+.dropdown-wrapper {
+    margin-bottom: 20px; 
+}
+
+#languageSelect {
+    /* MODIFICACIÓN CLAVE: Ahora ocupa el 100% del ancho del contenedor */
+    width: 100%; 
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* * ESTADOS DE LA UI: Base para las cajas de estado
+ */
+.state-box {
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* 1. EMPTY & LOADING STATE (Cajas de texto gris claro) */
+.empty-state, .loading-state {
+    background-color: #f0f0f0; 
+    color: #888;
+}
+
+/* 2. ERROR STATE (Fondo rosa/rojo, texto rojo) */
+.error-state {
+    background-color: #ffe0e0;
+    color: #cc0000;
+    flex-direction: column;
+}
+
+.error-button {
+    background-color: #cc0000; 
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* * 3. SUCCESS STATE (Contenedor de los detalles del repositorio) 
+ */
+.success-state {
+    padding: 0; 
+    background-color: transparent;
+    display: block;
+    text-align: left;
+}
+
+.repository-details {
+    margin-bottom: 20px;
+}
+
+/* Nombre del Repositorio y su estilo (Ahora contiene el enlace) */
+.repo-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+/* Estilo para el enlace dentro de repo-name */
+#repoLink {
+    color: inherit; 
+    text-decoration: none; 
+}
+
+#repoLink:hover {
+    text-decoration: underline; 
+}
+
+/* Contador de forks pequeño (ej. '7') */
+.repo-forks-count {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    background-color: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Descripción del Repositorio */
+.repo-description {
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+/* Metadatos (Lenguaje, Estrellas, Forks, Issues) */
+.repo-meta {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    color: #555;
+}
+
+.language-tag {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Botón Refresh (Fondo gris claro) */
+.refresh-button {
+    width: 100%;
+    background-color: #f0f0f0; 
+    color: #333;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* * Clase de Utilidad: Oculta elementos que no son el estado actual 
+ */
+.hidden {
+    display: none !important;
+}

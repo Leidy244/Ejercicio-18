@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 18</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="finder-container">
+
+        <div class="finder-header">
+            <div class="logo"></div>
+            <h1>GitHub Repository Finder</h1>
+        </div>
+        
+        <div class="dropdown-wrapper">
+            <select id="languageSelect">
+                <option value="" disabled selected>Selecciona un lenguaje</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+            </select>
+        </div>
+        <div id="statusContainer">
+
+            <div id="emptyState" class="state-box empty-state">
+                <p>Selecciona por favor un lenguaje</p>
+            </div>
+
+            <div id="loadingState" class="state-box loading-state hidden">
+                <p>Cargando</p>
+            </div>
+
+            <div id="errorState" class="state-box error-state hidden">
+                <p>Error</p>
+                <button id="retryButton" class="error-button">Clickeame para refrescar</button>
+            </div>
+
+            <div id="successState" class="state-box success-state hidden">
+                <div class="repository-details">
+                    <div class="repo-name">
+                         <a id="repoLink" href="#" target="_blank">
+                            driver.js 
+                        </a>
+                        <span class="repo-forks-count" id="forksCountTop">7</span>
+                    </div>
+                    <p class="repo-description" id="repoDescription">
+                        A light-weight, no-dependency, vanilla JavaScript engine to drive user's focus across the page.
+                    </p>
+                    <div class="repo-meta">
+                        <span class="language-tag" id="repoLanguageTag">JavaScript</span>
+                        <span class="meta-item star-count" id="starCount">⭐ 24,442</span>
+                        <span class="meta-item fork-count" id="forkCount">🌱 1,571</span>
+                        <span class="meta-item issue-count" id="issueCount">💡 120</span>
+                    </div>
+                </div>
+                <button id="refreshButton" class="refresh-button">Refrescar</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
